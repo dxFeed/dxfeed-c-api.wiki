@@ -2,6 +2,7 @@
 1. Install tools:
     ```shell
     su
+    cd ~
     yum -y update
     yum install -y wget tar which
     ```
@@ -19,6 +20,7 @@
     ```shell
     wget https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1-Linux-x86_64.sh
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
+    update-alternatives --install /usr/bin/cmake cmake ~/bin/cmake 60
     rm -f cmake-3.19.1-Linux-x86_64.sh
     yum -y install epel-release && yum install -y p7zip p7zip-plugins
     yum install -y http://opensource.wandisco.com/centos/6/git/x86_64/wandisco-git-release-6-1.noarch.rpm
