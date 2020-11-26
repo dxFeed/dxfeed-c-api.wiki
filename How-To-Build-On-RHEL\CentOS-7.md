@@ -3,7 +3,7 @@
     ```shell
     su
     yum -y update && yum install -y wget tar which
-    yum install -y gcc binutils binutils-devel gcc-c++
+    yum install -y gcc binutils binutils-devel gcc-c++ make
     wget https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1-Linux-x86_64.sh
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
     rm -f cmake-3.19.1-Linux-x86_64.sh
