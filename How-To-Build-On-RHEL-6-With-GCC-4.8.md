@@ -1,5 +1,5 @@
 1. RHEL 6
-1. Install all tools
+1. Install tools:
     ```shell
     su
     yum -y update
@@ -8,11 +8,15 @@
 
     See: https://stackoverflow.com/a/35094717/1889120
 
-    Install devtoolset via hack
+    Install devtoolset via hack:
     ```shell
     wget -O /etc/yum.repos.d/slc6-devtoolset.repo http://linuxsoft.cern.ch/cern/devtoolset/slc6-devtoolset.repo
     wget -O /etc/pki/rpm-gpg/RPM-GPG-KEY-cern http://ftp.scientificlinux.org/linux/scientific/obsolete/5x/x86_64/RPM-GPG-KEYs/RPM-GPG-KEY-cern
     yum install -y devtoolset-2-gcc devtoolset-2-binutils devtoolset-2-binutils-devel devtoolset-2-gcc-c++
+    ```
+
+    Install CMake, 7Zip and git:
+    ```shell
     wget https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1-Linux-x86_64.sh
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
     rm -f cmake-3.19.1-Linux-x86_64.sh
