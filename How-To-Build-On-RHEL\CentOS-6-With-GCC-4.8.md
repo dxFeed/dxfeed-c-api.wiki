@@ -2,7 +2,7 @@
 1. Install all tools
     ```shell
     su
-    yum install -y wget tar
+    yum install -y wget tar which
     wget http://people.centos.org/tru/devtools-2/devtools-2.repo -O /etc/yum.repos.d/devtools-2.repo
     yum install -y devtoolset-2-gcc devtoolset-2-binutils devtoolset-2-binutils-devel
     yum install -y devtoolset-2-gcc-c++
