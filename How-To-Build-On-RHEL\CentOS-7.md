@@ -8,7 +8,8 @@
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
     update-alternatives --install /usr/bin/cmake cmake ~/bin/cmake 60
     rm -f cmake-3.19.1-Linux-x86_64.sh
-    yum -y install epel-release && yum install -y p7zip p7zip-plugins
+    yum -y install https://www.mirrorservice.org/sites/dl.fedoraproject.org/pub/epel/7/x86_64/Packages/p/p7zip-16.02-10.el7.x86_64.rpm
+    yum -y install https://www.mirrorservice.org/sites/dl.fedoraproject.org/pub/epel/7/x86_64/Packages/p/p7zip-plugins-16.02-10.el7.x86_64.rpm   
     yum -y install https://packages.endpoint.com/rhel/7/os/x86_64/endpoint-repo-1.7-1.x86_64.rpm
     yum install -y git
     ```
