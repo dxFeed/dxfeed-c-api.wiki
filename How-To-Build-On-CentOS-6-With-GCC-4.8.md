@@ -1,4 +1,4 @@
-1. Install RHEL\CentOS 6
+1. CentOS 6
 1. Install all tools
     ```shell
     su
