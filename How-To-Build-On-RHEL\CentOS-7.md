@@ -24,4 +24,11 @@
     999.0.0 -- version number
 
 The assembled bundle will be located in the `build` directory
-    
+
+Known Issues:
+* Docker CentOS 7: `bash: ./make_package.sh: /bin/sh: bad interpreter: No such file or directory`
+
+    Solution:
+    ```
+    ln -sf /usr/bin/bash /bin/sh
+    ```
