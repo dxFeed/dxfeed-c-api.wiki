@@ -26,8 +26,8 @@
 The assembled bundle will be located in the `build` directory
 
 _**Run a sample:**_
-```
-cd x64/Release
+```shell
+cd build/x64/Release/
 ./CommandLineSample_64 demo.dxfeed.com:7300 TRADE,ORDER MSFT,IBM
 ```
 
