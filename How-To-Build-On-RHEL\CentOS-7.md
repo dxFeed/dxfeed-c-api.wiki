@@ -25,6 +25,12 @@
 
 The assembled bundle will be located in the `build` directory
 
+_**Run a sample:**_
+```
+cd x64/Release
+./CommandLineSample_64 demo.dxfeed.com:7300 TRADE,ORDER MSFT,IBM
+```
+
 **Known Issues:**
 * Docker CentOS 7: `bash: ./make_package.sh: /bin/sh: bad interpreter: No such file or directory`
 
