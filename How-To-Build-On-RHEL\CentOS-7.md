@@ -6,6 +6,7 @@
     yum install -y gcc binutils binutils-devel gcc-c++ make
     wget https://github.com/Kitware/CMake/releases/download/v3.19.1/cmake-3.19.1-Linux-x86_64.sh
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
+    update-alternatives --install /usr/bin/cmake cmake ~/bin/cmake 60
     rm -f cmake-3.19.1-Linux-x86_64.sh
     yum -y install epel-release && yum install -y p7zip p7zip-plugins
     yum -y install https://packages.endpoint.com/rhel/7/os/x86_64/endpoint-repo-1.7-1.x86_64.rpm
