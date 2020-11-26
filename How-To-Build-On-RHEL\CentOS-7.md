@@ -8,7 +8,7 @@
     bash cmake-3.19.1-Linux-x86_64.sh --skip-license
     rm -f cmake-3.19.1-Linux-x86_64.sh
     yum -y install epel-release && yum install -y p7zip p7zip-plugins
-    yum install -y http://opensource.wandisco.com/centos/6/git/x86_64/wandisco-git-release-6-1.noarch.rpm
+    yum install -y http://opensource.wandisco.com/centos/7/git/x86_64/wandisco-git-release-7-1.noarch.rpm
     yum install -y git
     ```
 1. Clone the repo
