@@ -1,3 +1,5 @@
+# _CentOS 6 went completely end of life. This instruction is out of date_
+
 1. CentOS 6
 1. Install all tools
     ```shell
