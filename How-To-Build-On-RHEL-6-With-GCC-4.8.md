@@ -43,6 +43,11 @@
     ./make_package.sh 999.0.0 rebuild no-test no-tls
     ```
     999.0.0 -- version number
+    
+    You can build a static version of the library (without TLS support):
+    ```shell
+    ./make_package.sh 999.0.0 rebuild no-test static
+    ```
 
 The assembled bundle will be located in the `build` directory
 
