@@ -6,5 +6,5 @@ Welcome to the dxfeed-c-api wiki!
 * [How To Build On RHEL\CentOS 7](How-To-Build-On-RHEL%5CCentOS-7)
 
 ### FAQ:
-* [Data Delays. What To Do?]()
+* [Data Delays](Data-Delays)
 
