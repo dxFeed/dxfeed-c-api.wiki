@@ -1,6 +1,6 @@
 Delays for all types of events and for all symbols? If not, then most likely it is not the API issue. Possibly a problem with the network or services.
-You can also connect an "onHeartbeat" handler for heartbeats from the server and look at `server_lag_mark` and `connection_rtt`, as in the sample:
-https://github.com/dxFeed/dxfeed-c-api/blob/f99e84cf7c267a68d5bc8fe57534596f13d6e650/samples/CommandLineSample/CommandLineSample.c#L647
+You can also connect an "onHeartbeat" handler for heartbeats from the server and look at `server_lag_mark` and `connection_rtt`, as in the sample:  
+https://github.com/dxFeed/dxfeed-c-api/blob/f99e84cf7c267a68d5bc8fe57534596f13d6e650/samples/CommandLineSample/CommandLineSample.c#L647  
 https://github.com/dxFeed/dxfeed-c-api/blob/f99e84cf7c267a68d5bc8fe57534596f13d6e650/samples/CommandLineSample/CommandLineSample.c#L511-L515
 
 A large `server_lag_mark` may indicate that the service spends a lot of time serializing and sending data. 
