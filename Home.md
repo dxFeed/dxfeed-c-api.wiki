@@ -7,5 +7,5 @@ Welcome to the dxfeed-c-api wiki!
 
 ### FAQ:
 * [Data Delays](Data-Delays)
-* [The restrictions when an application can add remove symbols from a subscription](The-restrictions-when-an-application-can-add-remove-symbols-from-a-subscription)
+* [The restrictions when an application can add or remove symbols from a subscription](The-restrictions-when-an-application-can-add-or-remove-symbols-from-a-subscription)
 
